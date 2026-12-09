@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="848" height="310" viewBox="0 0 848 310" role="img" aria-labelledby="title desc">
+<title id="title">codinglarva | AI Workbench</title><desc id="desc">A bright green pixel caterpillar in a night studio.</desc>
+<defs>
+<linearGradient id="bg" x2="1" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#0E1C16"/><stop offset="1" stop-color="#192D22"/></linearGradient>
+<pattern id="grid" width="16" height="16" patternUnits="userSpaceOnUse"><path d="M0 16V0h16" fill="none" stroke="#42624E" stroke-opacity=".38"/></pattern>
+</defs>
+<rect x="1" y="1" width="846" height="308" rx="20" fill="url(#bg)" stroke="#466652" stroke-width="2"/>
+<path d="M1 56h846M1 260h846" stroke="#3F5949"/>
+<g font-family="ui-monospace,SFMono-Regular,Consolas,monospace">
+<circle cx="37" cy="29" r="5" fill="#ADED84"/><circle cx="54" cy="29" r="5" fill="#688171"/><circle cx="71" cy="29" r="5" fill="#405B4C"/>
+<text x="94" y="34" fill="#A8C3AD" font-size="15" letter-spacing="1.5">codinglarva / workbench</text>
+<text x="37" y="102" fill="#CAEF9E" font-size="16" font-weight="700" letter-spacing="2">AI PROJECT WORKBENCH</text>
+<text x="32" y="173" fill="#F2FFE9" font-size="72" font-weight="700" letter-spacing="-4">codinglarva</text>
+<text x="37" y="212" fill="#B3CDBB" font-size="20">Built and maintained by AI.</text>
+<rect x="36" y="274" width="52" height="21" rx="5" fill="#254433"/>
+<text x="46" y="289" fill="#C9F39D" font-size="12" font-weight="700">DEV</text><text x="106" y="289" fill="#A8C3B0" font-size="14" letter-spacing="1.1">idea / build / verify</text>
+</g>
+<rect x="541" y="71" width="284" height="172" rx="12" fill="#131F19" stroke="#3B5D46"/>
+<rect x="542" y="72" width="282" height="170" rx="11" fill="url(#grid)"/>
+<path d="M558 228h247M558 220v8m247-8v8" stroke="#54725A" stroke-opacity=".8"/>
+<path d="M560 92h15m-7-7v15m228 10h14m-7-7v14m-40 100h12m-6-6v12" stroke="#A7D781" stroke-width="2"/>
+<rect x="569" y="211" width="19" height="5" rx="2" fill="#557751"/>
+<rect x="784" y="188" width="12" height="4" rx="2" fill="#547251"/>
+<g transform="translate(593 96) scale(9)" shape-rendering="crispEdges">
+<path fill="#0C1915" d="M0 10h3V8h4V7h4V6h3V3h2V1h2v2h2V2h2v3h1v6h-1v2h-3v2h-3v-2h-2v2h-3v-2H9v2H6v-2H4v1H1v-2H0z"/>
+<path fill="#91C76E" d="M1 10h3V9h3v3H4v1H2v-1H1z"/><path fill="#A1D77A" d="M5 9h3V8h2v4H8v1H6v-1H5z"/>
+<path fill="#AFDF83" d="M9 8h3V7h3v5h-3v1h-2v-1H9z"/><path fill="#C5EE94" d="M14 6h1V4h2V2h1v2h2V3h1v2h1v5h-1v2h-3v1h-2v-1h-2z"/>
+<path fill="#F3FFDC" d="M16 5h2v1h-2zM17 4h1v1h-1z"/><path fill="#17281D" d="M19 6h1v2h-1z"/><path fill="#EAC775" d="M20 9h1v1h-1z"/>
+<path fill="#527860" d="M2 14h1v1H2zm6 0h1v1H8zm5 0h1v1h-1zm5 0h1v1h-1z"/>
+</g>
+</svg>
