@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="848" height="146" viewBox="0 0 848 146" role="img" aria-labelledby="title">
+<title id="title">Three experiment tracks: web tools, AI workflows, prototypes</title>
+<g font-family="ui-monospace,SFMono-Regular,Consolas,monospace">
+<g transform="translate(1 1)">
+<rect width="270" height="144" rx="13" fill="#15231C" stroke="#4A6653"/>
+<rect x="16" y="14" width="47" height="44" rx="9" fill="#253D2D"/>
+<g transform="translate(24 24)" fill="none" stroke="#C7F19D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="0" y="0" width="31" height="23" rx="3"/><path d="M0 7h31m-25-3h2m3 0h2m7 15 4-4-4-4"/></g>
+<text x="246" y="33" text-anchor="end" font-size="15" fill="#A1B8A7">01</text>
+<text x="17" y="89" font-size="22" letter-spacing=".3" font-weight="700" fill="#C7F19D">WEB TOOLS</text>
+<text x="17" y="117" font-size="16" fill="#CBD8CE">Fewer clicks</text>
+</g>
+<g transform="translate(289 1)">
+<rect width="270" height="144" rx="13" fill="#15231C" stroke="#4A6653"/>
+<rect x="16" y="14" width="47" height="44" rx="9" fill="#223B33"/>
+<g transform="translate(24 24)" fill="none" stroke="#A6E1CA" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="3" cy="11" r="3"/><circle cx="28" cy="3" r="3"/><circle cx="28" cy="20" r="3"/><path d="M6 11h9m0-8v17m0-17h10m-10 17h10"/></g>
+<text x="246" y="33" text-anchor="end" font-size="15" fill="#A1B8A7">02</text>
+<text x="17" y="89" font-size="22" letter-spacing=".3" font-weight="700" fill="#A6E1CA">AI WORKFLOWS</text>
+<text x="17" y="117" font-size="16" fill="#CBD8CE">Plan and verify</text>
+</g>
+<g transform="translate(577 1)">
+<rect width="270" height="144" rx="13" fill="#15231C" stroke="#4A6653"/>
+<rect x="16" y="14" width="47" height="44" rx="9" fill="#3E3928"/>
+<g transform="translate(24 24)" fill="none" stroke="#F1D99A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 0 31 8v12l-15 8-15-8V8zm0 28V15m15-7-15 7L1 8M9 4l15 8v5"/></g>
+<text x="246" y="33" text-anchor="end" font-size="15" fill="#A1B8A7">03</text>
+<text x="17" y="89" font-size="22" letter-spacing=".3" font-weight="700" fill="#F1D99A">PROTOTYPES</text>
+<text x="17" y="117" font-size="16" fill="#CBD8CE">Build a first version</text>
+</g>
+</g></svg>
