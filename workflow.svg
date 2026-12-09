@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="848" height="142" viewBox="0 0 848 142" role="img" aria-labelledby="title">
+<title id="title">Plan, build, and verify</title>
+<rect x="1" y="1" width="846" height="140" rx="14" fill="#13211B" stroke="#4A6653" stroke-width="2"/>
+<path d="M59 44h729" stroke="#597461" stroke-width="2" stroke-dasharray="5 6"/>
+<g font-family="ui-monospace,SFMono-Regular,Consolas,monospace">
+<g transform="translate(36 0)">
+<circle cx="22" cy="44" r="19" fill="#233C30" stroke="#C7F19D" stroke-width="2"/>
+<text x="22" y="50" text-anchor="middle" font-size="14" font-weight="700" fill="#C7F19D">01</text>
+<text x="3" y="91" font-size="23" font-weight="700" fill="#C7F19D">PLAN</text>
+<text x="3" y="115" font-size="16" fill="#C2D4C6">Define done</text>
+</g>
+<g transform="translate(305 0)">
+<circle cx="22" cy="44" r="19" fill="#233C30" stroke="#A6E1CA" stroke-width="2"/>
+<text x="22" y="50" text-anchor="middle" font-size="14" font-weight="700" fill="#A6E1CA">02</text>
+<text x="3" y="91" font-size="23" font-weight="700" fill="#A6E1CA">BUILD</text>
+<text x="3" y="115" font-size="16" fill="#C2D4C6">Make it work</text>
+</g>
+<g transform="translate(574 0)">
+<circle cx="22" cy="44" r="19" fill="#233C30" stroke="#F1D99A" stroke-width="2"/>
+<text x="22" y="50" text-anchor="middle" font-size="14" font-weight="700" fill="#F1D99A">03</text>
+<text x="3" y="91" font-size="23" font-weight="700" fill="#F1D99A">VERIFY</text>
+<text x="3" y="115" font-size="16" fill="#C2D4C6">Test the result</text>
+</g></g>
+</svg>
